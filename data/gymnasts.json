@@ -1,0 +1,23 @@
+[
+    {
+        "id": "689888eb114cd",
+        "firstName": "raqeeb",
+        "lastName": "September",
+        "age": 19,
+        "experienceLevel": "intermediate"
+    },
+    {
+        "id": "6898890234e9c",
+        "firstName": "Daiyaan",
+        "lastName": "September",
+        "age": 22,
+        "experienceLevel": "beginner"
+    },
+    {
+        "id": "6898891b03441",
+        "firstName": "Shiyaam",
+        "lastName": "pulse",
+        "age": 40,
+        "experienceLevel": "advanced"
+    }
+]

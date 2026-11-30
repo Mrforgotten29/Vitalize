@@ -1,0 +1,29 @@
+[
+    {
+        "id": "68988868337b6",
+        "name": "kickboxing session",
+        "description": "High kicks ad defence",
+        "coach": "Raygana September",
+        "coachContact": "Rayray@gmail.com",
+        "duration": 8,
+        "level": "advanced"
+    },
+    {
+        "id": "6898889707bc2",
+        "name": "Weightlifting session",
+        "description": "beginner class",
+        "coach": "Ronnie Coleman",
+        "coachContact": "BigRon@gmail.com",
+        "duration": 9,
+        "level": "beginner"
+    },
+    {
+        "id": "689888da493ec",
+        "name": "boxing",
+        "description": "intermediate attack and defence",
+        "coach": "Abied September",
+        "coachContact": "AbiedsTrainning@gmail.com",
+        "duration": 13,
+        "level": "intermediate"
+    }
+]
