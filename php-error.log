@@ -1,0 +1,10 @@
+[04-Aug-2025 15:27:48 UTC] PHP Warning:  Undefined array key "coach_contact" in C:\Program Files\Ampps\www\vitalize\index.php on line 65
+[04-Aug-2025 15:27:48 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\Program Files\Ampps\www\vitalize\index.php on line 65
+[04-Aug-2025 15:27:48 UTC] PHP Warning:  Undefined array key "skill_level" in C:\Program Files\Ampps\www\vitalize\index.php on line 67
+[04-Aug-2025 15:27:48 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\Program Files\Ampps\www\vitalize\index.php on line 67
+[04-Aug-2025 15:27:48 UTC] PHP Warning:  Undefined array key "progress" in C:\Program Files\Ampps\www\vitalize\index.php on line 71
+[05-Aug-2025 13:10:59 UTC] PHP Warning:  Undefined array key "skill_level" in C:\Program Files\Ampps\www\vitalize\index.php on line 53
+[05-Aug-2025 13:10:59 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\Program Files\Ampps\www\vitalize\index.php on line 53
+[05-Aug-2025 13:10:59 UTC] PHP Warning:  Undefined array key "coach_contact" in C:\Program Files\Ampps\www\vitalize\index.php on line 55
+[05-Aug-2025 13:10:59 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\Program Files\Ampps\www\vitalize\index.php on line 55
+[05-Aug-2025 13:10:59 UTC] PHP Warning:  Undefined array key "progress" in C:\Program Files\Ampps\www\vitalize\index.php on line 59
